@@ -1,0 +1,18 @@
+canonical_identifier: bkk:krp/KR3a0156/chant/v1/juan/1
+seq: 1
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 文釋離黃倉庚也鳴則蠶生陸德明爾雅釋文揣摩揣人主之情摩而近之也史記蘇秦列傳司馬貞索隱瓠巴齊人也文選馬季長長笛賦李善注管子曰夫士懷耿介之心不蔭惡木之枝惡木尚能恥之況與惡人同處文選陸士衡猛虎行注引李善曰今撿管子近亡數篇恐是亡篇之內而邃見之
+  hash: sha256:9ef7522c5537884a3a72ffda805aa7857abfa395d81123be63c23a843c176aba
+  markers:
+  - {type: 'tls:head', offset: 0, content: '', id: KR3a0156_CHANT_001-1a.1-h}
+metadata:
+  title: 文釋一卷
+  edition:
+    short: chant
+  source:
+    repository: tls-texts
+    path: data/tls/KR3a0156.xml
+hash: sha256:8cffbd41aa15126fc2e7d24c48204f34d1ccf5fc58469ffd5de84fc53ce3174a

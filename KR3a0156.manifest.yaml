@@ -1,0 +1,39 @@
+canonical_identifier: bkk:krp/KR3a0156/v1
+canonical_location: https://kanripo.org/bkk/KR3a0156/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 文釋一卷
+  identifiers:
+    krp: KR3a0156
+  tags:
+    kr-categories: KR3a
+    tls-dates: dat04500
+  source:
+    repository: tls-texts
+    path: data/tls/KR3a0156.xml
+  edition:
+    short: bkk
+assets:
+  parts:
+  - seq: 1
+    filename: KR3a0156_001.yaml
+    hash: sha256:8cffbd41aa15126fc2e7d24c48204f34d1ccf5fc58469ffd5de84fc53ce3174a
+  markers:
+  - seq: 1
+    role: markers
+    filename: assets/KR3a0156_001.markers.yaml
+    hash: sha256:8d7a719fffa3750796de1f59f1e4842abdfa192e8bb5e391d71719ecb44c3193
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR3a0156_CHANT_001-1a.1-h
+    span:
+    - body
+    - 0
+    - 116
+  label: 文釋
+  type: section
+  level: 1
+hash: sha256:256d313e5d0c3118e291d2226e8c17d768ef95a5da8216fa6068607cb32223e9
