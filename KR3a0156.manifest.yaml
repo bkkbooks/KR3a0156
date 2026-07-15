@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR3a0156/v1
 canonical_location: https://kanripo.org/bkk/KR3a0156/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:80d2d927b8deb12efb4a2db45a88623d21d8eb0caa5df4e1fce34edd8ec300b3
 metadata:
   title: 文釋一卷
   identifiers:
@@ -36,4 +36,4 @@ table_of_contents:
   label: 文釋
   type: section
   level: 1
-hash: sha256:256d313e5d0c3118e291d2226e8c17d768ef95a5da8216fa6068607cb32223e9
+hash: sha256:f978dad19a84e989364e6572f1251a3075e45cec1ce7ce707ae3e2c9f943aa9c
